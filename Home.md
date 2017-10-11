@@ -1,9 +1,6 @@
 # Documentación de delitos
 Bienvenidos al wiki de la documentación para la solución al reto incidencia delictiva
 
-## Objetivo
-Generar mapas de calor por incidencia delictiva en el municipio permitiendo que el ciudadano pueda reportar de manera anónima un delito del cual es afectado o testigo.
-
 ## Productos esperados
 * Plataforma de administración web
 * Aplicación móvil para Android y iOS
@@ -19,4 +16,4 @@ Generar mapas de calor por incidencia delictiva en el municipio permitiendo que 
 |---|---|---|
 |[[Justificación\|Justificacion]]|[[Instalación de herramientas de desarrollo\|Herramientas]]|[[Manual de instalación\|Instalacion]]|
 |[[Alcance]]||[[Manual de administración\|Administracion]]|
-|||[[Manual de usuario\|Usuario]]|
+|[[Objetivo]]||[[Manual de usuario\|Usuario]]|
