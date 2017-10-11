@@ -1,5 +1,5 @@
 # Documentación de delitos
-Bienvenidos al wiki de la documentación para la solución al reto incidencia delictiva
+Bienvenidos al wiki de la documentación para la solución al reto **incidencia delictiva**
 
 ## Productos esperados
 * Plataforma de administración web
