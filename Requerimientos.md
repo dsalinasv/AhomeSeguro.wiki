@@ -1,3 +1,4 @@
+## Requerimientos
 * Catalogo de tipos de delito a reportar
 * Mapa de calor georeferenciado de delitos publicados
 * App móvil donde el usuario pueda:
