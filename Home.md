@@ -5,7 +5,7 @@ Bienvenidos al wiki de la documentación para la solución al reto incidencia de
 Generar mapas de calor por incidencia delictiva en el municipio permitiendo que el ciudadano pueda reportar de manera anónima un delito del cual es afectado o testigo.
 
 ## Productos esperados
-Plataforma*  de administración web
+* Plataforma de administración web
 * Aplicación móvil para Android y iOS
 
 ## Requerimientos
