@@ -17,6 +17,6 @@ Generar mapas de calor por incidencia delictiva en el municipio permitiendo que 
 
 |Proyecto|Desarrollo|Manuales|
 |---|---|---|
-|[[Justificación|Justificacion]]|[[Instalación de herramientas de desarrollo|Herramientas]]|[[Manual de instalación|Instalacion]]|
-|[[Alcance]]||[[Manual de administración|Administracion]]|
-|||[[Manual de usuario|Usuario]]|
+|[[Justificación||Justificacion]]|[[Instalación de herramientas de desarrollo||Herramientas]]|[[Manual de instalación||Instalacion]]|
+|[[Alcance]]||[[Manual de administración||Administracion]]|
+|||[[Manual de usuario||Usuario]]|
