@@ -15,12 +15,12 @@ Generar mapas de calor por incidencia delictiva en el municipio permitiendo que 
   * Reportar un delito (indicar si usuario fue afectado directamente o fue testigo, tipo de delito, georeferencia, fecha-hora, evidencia (foto/video), opción de reporte anónimo o solicitar ayuda.)
 * Reportes
 
-[[Justificación]]
+[[Justificación|Justificacion]]
 
 [[Alcance]]
 
-[[Manual de instalación]]
+[[Manual de instalación|Instalacion]]
 
-[[Manual de administración]]
+[[Manual de administración|Administracion]]
 
-[[Manual de usuario]]
+[[Manual de usuario|Usuario]]
