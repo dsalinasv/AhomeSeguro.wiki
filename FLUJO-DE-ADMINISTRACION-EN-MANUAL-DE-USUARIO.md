@@ -36,6 +36,8 @@ Paso 2. Se da click en consultar
 ![](https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Pantallas/pantallas%20flujo%20administrador/4.png?raw=true)
 
 Paso 3. Muestra en el mapa de calor, representado con color rojo en los puntos donde se han reportado incidencias en ese rango de fecha 
+
+
 ![]( https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Pantallas/pantallas%20flujo%20administrador/8.png?raw=true)
 
 ## Consultar catálogos existentes
