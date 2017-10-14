@@ -9,6 +9,6 @@ Bienvenidos al wiki de la documentación para la solución al reto **incidencia 
 
 ## Anexos 
 ### Links de descarga para implementación móvil y web
-http://cevaf.redirectme.net/AhomeSeguro.apk
+http://cevaf.redirectme.net/AhomeSeguroMovil.apk
 http://cevaf.redirectme.net/AhomeSeguroAdmin.exe
 https://play.google.com/store/apps/details?id=com.embarcadero.AhomeSeguro
