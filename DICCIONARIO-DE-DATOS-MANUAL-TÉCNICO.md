@@ -2,19 +2,12 @@
 # Documentación de delitos
 Bienvenidos al wiki de la documentación para la solución al reto **incidencia delictiva**
 
-|Proyecto|Desarrollo|Manuales|
-|---|---|---|
-|objetivo|[[Productos esperados\|Productos]]|[[Manual de instalación\|Instalacion]]|
-|[[Justificación\|Justificacion]]|[[Requerimientos]]|[[Manual de administración\|Administracion]]|
-|[[Alcance]]|[[Instalación de herramientas de desarrollo\|Herramientas]]|[[Manual de usuario\|Usuario]]|
-
-
-# Documentación de delitos
-Tabla Delitos
 |Campo|Tipo|Descripcion|
 |---|---|---|
 |ID|VARCHAR|Almacena el identificador de cada tipo de delito|
 |Nombre|VARCHAR|Nombre del tipo de delito registrado|
+
+
 
 
 Tabla Incidencias
