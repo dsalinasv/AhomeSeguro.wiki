@@ -4,8 +4,8 @@ Bienvenidos al wiki de la documentación para la solución al reto **incidencia 
 |Proyecto|Desarrollo|Manuales|
 |---|---|---|
 |[Objetivo](https://github.com/dsalinasv/AhomeSeguro/wiki/OBJETIVO-DE-LA-APLICACI%C3%93N)|[[Productos esperados\|Productos]]|[[Manual de instalación\|Instalacion]]|
-|[[Justificación\|Justificacion]]|[[Requerimientos]]|[[Manual de administración\|Administracion]]|
-|[[Alcance]]|[[Instalación de herramientas de desarrollo\|Herramientas]]|[[Manual de usuario\|Usuario]]|
+|[Justificación](https://github.com/dsalinasv/AhomeSeguro/wiki/JUSTIFICACI%C3%93N-DE-LA-APLICACI%C3%93N)|[[Requerimientos]]|[[Manual de administración\|Administracion]]|
+|[Alcance](https://github.com/dsalinasv/AhomeSeguro/wiki/ALCANCE-DE-LA-APLICACI%C3%93N)|[[Instalación de herramientas de desarrollo\|Herramientas]]|[[Manual de usuario\|Usuario]]|
 
 http://cevaf.redirectme.net/AhomeSeguro.apk
 
