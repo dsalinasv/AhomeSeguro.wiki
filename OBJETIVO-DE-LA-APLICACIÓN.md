@@ -1,0 +1,2 @@
+## Objetivo
+El objetivo principal de la aplicación es el de poder informar a la ciudadanía del municipio de Ahome acerca de sectores con alto índice de delincuencia, ofreciendo una mayor seguridad al proporcionar alertas de poder estar en una zona con riesgo y así como un botón de pánico en caso de estar siendo víctima o testigo de un acto de delincuencia y con eso notificar tanto a las autoridades correspondientes como a la población de este tipo de actos. 
