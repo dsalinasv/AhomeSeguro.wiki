@@ -1,6 +1,6 @@
-##  FLUJO DE ADMINISTRADOR
+# FLUJO DE ADMINISTRADOR
 
-# Ejecutar la aplicación Admin Delitos
+## Ejecutar la aplicación Admin Delitos
 
 Paso 1. Dar doble click cobre el ejecutable de la aplicación Amin Delitos
 
@@ -11,7 +11,7 @@ Paso 2. Se ejecuta la aplicación
 ![](https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Pantallas/pantallas%20flujo%20administrador/2.png?raw=true)
 
 
-# Consultar las incidencias ocurridas en los Mochis por tipo de delito
+## Consultar las incidencias ocurridas en los Mochis por tipo de delito
 
 Paso 1. Una vez ejecutada la aplicación en el campo de tipo de delito se selecciona uno de estos 
 
@@ -25,7 +25,7 @@ Paso 3. Muestra en el mapa de calor los puntos registrados con ese tipo de incid
 
 ![](https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Pantallas/pantallas%20flujo%20administrador/5.png?raw=true)
 
-# Consultar las incidencias ocurridas en los Mochis por rango de fecha
+## Consultar las incidencias ocurridas en los Mochis por rango de fecha
 
 Paso 1. Se ingresa la fecha inicial y la fecha final por la que se desea consultar las incidencias 
 
@@ -38,7 +38,7 @@ Paso 2. Se da click en consultar
 Paso 3. Muestra en el mapa de calor, representado con color rojo en los puntos donde se han reportado incidencias en ese rango de fecha 
 ![]( https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Pantallas/pantallas%20flujo%20administrador/8.png?raw=true)
 
-# Consultar catálogos existentes
+## Consultar catálogos existentes
 
 Paso 1. Se da click en la opción catálogos
 
@@ -52,7 +52,7 @@ Paso 3. Muestra una lista de los catálogos existentes
 
 ![](https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Pantallas/pantallas%20flujo%20administrador/11.png?raw=true)
 
-# Consultar reportes
+## Consultar reportes
 
 Paso 1. Se da click en la opción  reportes
 
