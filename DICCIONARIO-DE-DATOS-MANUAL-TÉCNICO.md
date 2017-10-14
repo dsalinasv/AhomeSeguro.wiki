@@ -1,6 +1,6 @@
 
-# Documentación de delitos
-Bienvenidos al wiki de la documentación para la solución al reto **incidencia delictiva**
+# DICCIONARIO DE DATOS MANUAL TÉCNICO
+Tabla Delitos
 
 |Campo|Tipo|Descripcion|
 |---|---|---|
@@ -8,6 +8,7 @@ Bienvenidos al wiki de la documentación para la solución al reto **incidencia 
 |Nombre|VARCHAR|Nombre del tipo de delito registrado|
 
 
+Tabla Incidencias
 
 |Campo|Tipo|Descripcion|
 |---|---|---|
