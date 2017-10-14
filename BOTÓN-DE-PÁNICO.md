@@ -1,0 +1,2 @@
+![](https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Mockups/Boton%20de%20Panico/Boton%20Panico%20p1.png)
+![](https://github.com/dsalinasv/AhomeSeguro/blob/master/Imagenes/Mockups/Boton%20de%20Panico/Boton%20Panico%20p2.png)
