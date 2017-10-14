@@ -1,4 +1,7 @@
-**# INSTALACIÓN DE APLICACIONES MANUAL TÉCNICO**
+# **INSTALACIÓN DE APLICACIONES MANUAL TÉCNICO**
+
+***
+
 **### Git**
 Instalar Git en Windows es muy fácil. El proyecto msysGit tiene uno de los procesos de instalación más sencillos. 
 * Paso 1. Simplemente descarga el archivo exe del instalador desde la página de GitHub, y ejecútalo:
