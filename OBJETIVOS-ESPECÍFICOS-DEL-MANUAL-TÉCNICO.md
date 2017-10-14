@@ -1,5 +1,5 @@
 # OBJETIVOS ESPECÍFICOS DEL MANUAL TÉCNICO
-* Proporcionar la lógica con la que se ha desarrollado la aplicación AS.
+* Proporcionar la lógica con la que se ha desarrollado la aplicación A.S.
 * Mostrar una guía de las especificaciones técnicas implementadas.
 * Especificar las herramientas empleadas.
 * Detallar el funcionamiento técnico de la aplicación.
