@@ -1,6 +1,14 @@
 # ÍNDICE MANUAL DE USUARIO
 
 ***
- 
-* [FLUJO](https://github.com/dsalinasv/AhomeSeguro/wiki/FLUJO-DE-ADMINISTRACION-EN-MANUAL-DE-USUARIO)
-* [INTRODUCCION](https://github.com/dsalinasv/AhomeSeguro/wiki/INTRODUCCI%C3%93N-DE-MANUAL-DE-USUARIO)
+
+## FLUJOS DE USUARIO 
+* [Itroducción](https://github.com/dsalinasv/AhomeSeguro/wiki/INTRODUCCI%C3%93N-DE-MANUAL-DE-USUARIO)
+* [Inicio del programa](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Inicio-del-programa))
+* [Registrar incidente](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Registrar-incidente))
+## FLUJOS DE ADMINISTRADOR
+* [Ejecutar app Admin delito](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Ejecutar-a-app))
+* [Consultar incidencia por tipo de delito](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Consulta-por-tipo-de-delito))
+* [Consultar incidencia por rango de fecha](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Consultar-por-rango-de-fecha))
+* [Consultar catálogos existentes](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Consulta-cat%C3%A1logo-exitente))
+* [Consultar reportes](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Consulta-reportes))
