@@ -40,25 +40,26 @@ Si instala Firebird bajo Windows 95/98/ME, desmarque la opción de instalar el a
 En plataformas de servidor –Windows NT, 2000 and XP– el servicio Firebird estará corriendo cuando la instalación se complete. La próxima vez que reinicie su servidor, el servicio se iniciará automáticamente.
 Las plataformas no servidoras –Windows 95, 98 and ME- no soportan servicios. La instalación iniciará el servidor Firebird como una aplicación, protegido por otra aplicación conocida como El Guardián. Si el servidor debe terminarse en forma anormal por alguna razón, el Guardián intentará reiniciarla automáticamente.
 **IBExpert**
-*Paso 1. Primero que nada se ingresa a la página oficial  ibexpert.net/Downloadcenter/ para iniciar a proceso de instalación 
-*Paso 2. Se selecciona la opción Registrar, se llenan los datos correspondientes y posteriormente se da click en guardar
-*Paso 3. Posteriormente nos lanza un mensaje donde nos comunica que nos ha enviado la contraseña al correo registrado, se selecciona la opción aceptar
-*Paso 4. Se inicia sesión en dicho correo registrado
-*Paso 5. Se visualiza en el correo recibido y se copia dicha contraseña asignada 
-*Paso 6. Regresamos a Ibexpert e iniciamos sesión, ingresando como usuario el correo que se registró y como contraseña la que nos llegó en nuestro correo
-*Paso 7. Ahora bien, ya muestra la opción para descargarlo, para lo cual aceptamos los términos, se da click en la opción descargar y posteriormente se inicia la descarga 
-*Paso 8. Una vez terminado el proceso de descarga se inicia el proceso de instalación, para lo cual se da click en la descarga concluida 
-*Paso 9. Se da click en siguiente 
-*Paso 10 . Aceptamos los acuerdos y damos click en siguiente
-*Paso 11. Damos click en siguiente
-*Paso 12. Se selecciona la opción siguiente
-*Paso 13. Click en la opción siguiente
-*Paso 14. Se selecciona la opción instalar 
-*Paso 15. Se inicia el proceso de instalación y se da click en finalizar una vez concluido el proceso 
-*Paso 16. Ingresamos el usuario, la contraseña que nos llegó al correo y se da click en la opción Get code el cual nos enviará un correo más con dicho código
-*Paso 17. Ingresamos una vez más en el correo registrado y copiamos dicho código 
-*Paso 18. Se pega en el campo correspondiente y se da click en la opción Ok
-*Paso 19. Se da click en la opción Si
-*Paso 20. Finalmente podemos trabajar con IBExpert
+•	Paso 1. Primero que nada se ingresa a la página oficial  ibexpert.net/Downloadcenter/ para iniciar a proceso de instalación 
+•	Paso 2. Se selecciona la opción Registrar, se llenan los datos correspondientes y posteriormente se da click en guardar
+•	Paso 3. Posteriormente nos lanza un mensaje donde nos comunica que nos ha enviado la contraseña al correo registrado, se selecciona la opción aceptar
+•	Paso 4. Se inicia sesión en dicho correo registrado
+•	Paso 5. Se visualiza en el correo recibido y se copia dicha contraseña asignada 
+•	Paso 6. Regresamos a Ibexpert e iniciamos sesión, ingresando como usuario el correo que se registró y como contraseña la que nos llegó en nuestro correo
+•	Paso 7. Ahora bien, ya muestra la opción para descargarlo, para lo cual aceptamos los términos, se da click en la opción descargar y posteriormente se inicia la descarga 
+•	Paso 8. Una vez terminado el proceso de descarga se inicia el proceso de instalación, para lo cual se da click en la descarga concluida 
+•	Paso 9. Se da click en siguiente 
+•	Paso 10 . Aceptamos los acuerdos y damos click en siguiente
+•	Paso 11. Damos click en siguiente
+•	Paso 12. Se selecciona la opción siguiente
+•	Paso 13. Click en la opción siguiente
+•	Paso 14. Se selecciona la opción instalar 
+•	Paso 15. Se inicia el proceso de instalación y se da click en finalizar una vez concluido el proceso 
+•	Paso 16. Ingresamos el usuario, la contraseña que nos llegó al correo y se da click en la opción Get code el cual nos enviará un correo más con dicho código
+•	Paso 17. Ingresamos una vez más en el correo registrado y copiamos dicho código 
+•	Paso 18. Se pega en el campo correspondiente y se da click en la opción Ok
+•	Paso 19. Se da click en la opción Si
+•	Paso 20. Finalmente podemos trabajar con IBExpert
+
 
 
