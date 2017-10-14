@@ -9,8 +9,6 @@ Bienvenidos al wiki de la documentación para la solución al reto **incidencia 
 
 
 
-
-Tabla Incidencias
 |Campo|Tipo|Descripcion|
 |---|---|---|
 |ID|VARCHAR|Almacena el identificador cada incidencia reportada|
