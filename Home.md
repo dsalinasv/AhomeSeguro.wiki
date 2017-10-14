@@ -10,3 +10,5 @@ Bienvenidos al wiki de la documentación para la solución al reto **incidencia 
 http://cevaf.redirectme.net/AhomeSeguro.apk
 
 http://cevaf.redirectme.net/AhomeSeguroAdmin.exe
+
+https://play.google.com/store/apps/details?id=com.embarcadero.AhomeSeguro
