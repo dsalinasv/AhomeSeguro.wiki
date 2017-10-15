@@ -3,7 +3,9 @@
 ***
 
 ## FLUJOS DE USUARIO 
+
 * [Introducción](https://github.com/dsalinasv/AhomeSeguro/wiki/INTRODUCCI%C3%93N-DE-MANUAL-DE-USUARIO)
+* ![Descarga e instalación de la app](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Descarga-e-instalaci%C3%B3n-de-App-Ahome-seguro))
 * [Inicio del programa](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Inicio-del-programa))
 * [Registrar incidente](https://github.com/dsalinasv/AhomeSeguro/wiki/MANUAL-DE-USUARIO-(Registrar-incidente))
 ## FLUJOS DE ADMINISTRADOR
